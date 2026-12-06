@@ -1,6 +1,6 @@
 pkgbase = yt-dlp-stripped
 	pkgdesc = A youtube-dl fork with additional features and fixes (stripped from unnecessary dependencies)
-	pkgver = 2026.11.23
+	pkgver = 2026.12.06
 	pkgrel = 1
 	url = https://github.com/yt-dlp/yt-dlp
 	arch = any
@@ -30,7 +30,7 @@ pkgbase = yt-dlp-stripped
 	optdepends = yt-dlp-ejs: non-deprecated YouTube support
 	provides = yt-dlp
 	conflicts = yt-dlp
-	source = yt-dlp-2026.11.23.tar.gz::https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.tar.gz
-	b2sums = 9e85fb84529d0a005bfdc7620a525f318359a2a6429f2e5dfbf9ad9cf83de3cba2421cb5657340b0fb7f1cd67fd6252023430e2526ec6264e5d19dab7893e014
+	source = yt-dlp-2026.12.06.tar.gz::https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz
+	b2sums = fb92c4a959182f39ea5275f8d2c8639bbcf8323656666c995af322461636b683bc034a3a7b6fed96b8485d70608f8bea4cd0951e58e0931e54183024075c7180
 
 pkgname = yt-dlp-stripped
